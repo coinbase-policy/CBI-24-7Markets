@@ -1,0 +1,21 @@
+asset,event_date,test,reason
+Gold,2026-04-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Gold,2026-06-21,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Gold,2026-07-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Silver,2026-04-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Silver,2026-06-21,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Silver,2026-07-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+Silver,2026-08-30,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+WTI,2026-04-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+WTI,2026-04-19,conditional,CME instrument changed between Friday and Sunday
+WTI,2026-06-21,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+WTI,2026-07-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+WTI,2026-07-19,conditional,CME instrument changed between Friday and Sunday
+WTI,2026-10-18,conditional,CME instrument changed between Friday and Sunday
+NatGas,2026-01-25,conditional,CME instrument changed between Friday and Sunday
+NatGas,2026-02-01,all,missing exact CME 18:00 bar
+NatGas,2026-04-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+NatGas,2026-04-26,conditional,CME instrument changed between Friday and Sunday
+NatGas,2026-06-21,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+NatGas,2026-07-05,conditional,no Friday close within 16:55--16:59 ET (holiday or missing data)
+NatGas,2026-07-26,conditional,CME instrument changed between Friday and Sunday

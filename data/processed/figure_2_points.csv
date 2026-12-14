@@ -1,0 +1,25 @@
+contract,usd_per_day,sample,series
+Oats (ZO),6000000.0,Apr 2025–Apr 2026,Historical weekday
+Cheese (CSC),8000000.0,Apr 2025–Apr 2026,Historical weekday
+Rough Rice (ZR),13000000.0,Apr 2025–Apr 2026,Historical weekday
+Class III Milk (DC),17000000.0,Apr 2025–Apr 2026,Historical weekday
+Copper (HG),38000000.0,Apr 2025–Apr 2026,Historical weekday
+E-micro Silver (QI),235000000.0,Apr 2025–Apr 2026,Historical weekday
+Nat Gas (NG) weekend,358637124.5474784,CME trade dates 2025-08-04 to 2026-10-30; BIT UTC 2025-08-01 to 2026-11-05,Estimated weekend
+KC Wheat (KE),551000000.0,Apr 2025–Apr 2026,Historical weekday
+Palladium (PA),609000000.0,Apr 2025–Apr 2026,Historical weekday
+E-micro Gold (QO),972000000.0,Apr 2025–Apr 2026,Historical weekday
+WTI (CL) weekend,1527864435.2758856,CME trade dates 2025-08-04 to 2026-10-30; BIT UTC 2025-08-01 to 2026-11-05,Estimated weekend
+Live Cattle (LE),1751000000.0,Apr 2025–Apr 2026,Historical weekday
+Platinum (PL),1853000000.0,Apr 2025–Apr 2026,Historical weekday
+Silver (SI) weekend,2020654367.3666255,CME trade dates 2025-08-04 to 2026-10-30; BIT UTC 2025-08-01 to 2026-11-05,Estimated weekend
+Corn (ZC),2578000000.0,Apr 2025–Apr 2026,Historical weekday
+Natural Gas (NG),3076000000.0,Apr 2025–Apr 2026,Historical weekday
+Micro Silver (SIL),4577000000.0,Apr 2025–Apr 2026,Historical weekday
+Gold (GC) weekend,7220501126.162804,CME trade dates 2025-08-04 to 2026-10-30; BIT UTC 2025-08-01 to 2026-11-05,Estimated weekend
+WTI Crude (CL),10423000000.0,Apr 2025–Apr 2026,Historical weekday
+Micro Gold (MGC),12662000000.0,Apr 2025–Apr 2026,Historical weekday
+Silver (SI),15938000000.0,Apr 2025–Apr 2026,Historical weekday
+CME Gold (GC),62374000000.0,Apr 2025–Apr 2026,Historical weekday
+10yr Treasury (ZN),146797000000.0,Apr 2025–Apr 2026,Historical weekday
+E-mini S&P 500 (ES),355778000000.0,Apr 2025–Apr 2026,Historical weekday

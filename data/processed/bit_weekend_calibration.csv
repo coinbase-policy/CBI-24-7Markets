@@ -1,0 +1,2 @@
+weekend_hours,cme_schedule_hours,weekday_break_hours,weekend_contracts_per_hour,weekday_contracts_per_hour,weekend_over_weekday_hourly_ratio,weekday_over_weekend_hourly_ratio,daily_scaling_factor,weekend_over_nonweekend_calendar_ratio,weekend_over_weekday_omit_blank_ratio,sample_start_utc,sample_end_utc,matched_bit_sample_ratio
+3235,7589,264,692.1261205564142,7001.881802609039,0.0988485867182897,10.11648252341652,0.10314635135821534,0.10151604919444232,0.10166008758156297,2025-08-01 00:00:00+00:00,2026-11-05 23:00:00+00:00,0.09873499160977564

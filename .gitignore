@@ -1,0 +1,28 @@
+# Python / OS cruft
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+venv/
+
+# Credentials — this package needs none at run time
+config.txt
+config.local.txt
+.env
+.env.*
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Licensed / restricted market data — NOT redistributable.
+#
+# data/raw/      licensed CME (Databento) minute bars, CDE exports, and
+#                Hyperliquid caches.
+# data/interim/  the same series re-keyed to UTC. Excluding raw alone would
+#                still publish the licensed bars, so both are excluded.
+#
+# Supply these yourself; see INPUTS.md for sources and file layout.
+# ---------------------------------------------------------------------------
+data/raw/
+data/interim/
